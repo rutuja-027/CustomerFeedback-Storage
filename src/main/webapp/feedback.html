@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+   <h1>Customer Feedback Form</h1>
+
+    <form action="feedback" method="post">
+
+        <lable>Feedback ID: </lable>
+        <input type="number" name="id" required>
+        <br><br>
+
+        <lable>Customer Name: </lable>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <lable>Email: </lable>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <lable>Rating: </lable>
+        <select name="rating" required>
+            <option value="1">1 - Poor</option>
+            <option value="2">2 - Average</option>
+            <option value="3">3 - Good</option>
+            <option value="4">4 - Very Good</option>
+            <option value="5">5 - Excellent</option>
+        </select>
+        <br><br>
+
+        <lable>Comments: </lable>
+        <textarea name="comments" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+</body>
+</html>
